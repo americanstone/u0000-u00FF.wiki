@@ -17,6 +17,7 @@ coded either as <code>&amp;amp;</code> or as <code>&amp;#38;</code>.
 <span class="contrast">Warning!</span>  Browsers may be unable to correctly 
 interpret all of these characters.
 </p>
+## javascript to check string is valid in html
 `if (/([^\u0000-\u00ff])/.test(s)) {
                 throw new Error('INVALID_CHARACTER_ERR');
             }    `
