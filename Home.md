@@ -17,6 +17,9 @@ coded either as <code>&amp;amp;</code> or as <code>&amp;#38;</code>.
 <span class="contrast">Warning!</span>  Browsers may be unable to correctly 
 interpret all of these characters.
 </p>
+`if (/([^\u0000-\u00ff])/.test(s)) {
+                throw new Error('INVALID_CHARACTER_ERR');
+            }    `
 
 <table class="data">
 <tr>
@@ -1819,4 +1822,3 @@ interpret all of these characters.
 <td>Latin small letter y, diaeresis</td>
 </tr>
 </table>
-
